@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanuman Systems</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --text: #17202a;
+      --muted: #5d6d7e;
+      --brand: #ff8800;
+      --brand-dark: #ff8800;
+      --line: #d9e2ec;
+      --panel: #ffffff;
+      --accent: #f5b942;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 16px;
+    }
+
+    .profile-box {
+      width: min(100%, 920px);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 18px 45px rgba(23, 32, 42, 0.10);
+      overflow: hidden;
+    }
+
+    .top {
+      padding: 30px;
+      background: linear-gradient(135deg, #ff8800, #ff8000);
+      color: white;
+    }
+
+    .top h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 44px);
+      letter-spacing: 0;
+    }
+
+    .top p {
+      margin: 0;
+      max-width: 680px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 17px;
+    }
+
+    .action-area {
+      padding: 26px 30px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .action-area span {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .show-link {
+      appearance: none;
+      border: 0;
+      border-radius: 6px;
+      background: var(--brand);
+      color: white;
+      padding: 12px 18px;
+      min-height: 44px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 160ms ease, transform 160ms ease;
+    }
+
+    .show-link:hover,
+    .show-link:focus-visible {
+      background: var(--brand-dark);
+      transform: translateY(-1px);
+      outline: 3px solid rgba(245, 185, 66, 0.55);
+      outline-offset: 3px;
+    }
+
+    .content {
+      display: none;
+      padding: 30px;
+    }
+
+    .content.is-visible {
+      display: block;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 24px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 28px 0 12px;
+      font-size: 19px;
+      color: var(--brand-dark);
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 7px 0;
+    }
+
+    .brands,
+    .strengths {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .brands li,
+    .strengths li {
+      margin: 0;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px 11px;
+      background: #fbfdff;
+      color: #243447;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .note {
+      margin-top: 24px;
+      padding: 16px;
+      border-left: 4px solid var(--accent);
+      background: #fff9e8;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .signature {
+      margin-top: 24px;
+      font-weight: 700;
+      color: var(--brand-dark);
+    }
+
+    @media (max-width: 620px) {
+      .top,
+      .action-area,
+      .content {
+        padding: 22px;
+      }
+
+      .action-area {
+        align-items: stretch;
+      }
+
+      .show-link {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="profile-box">
+      <div class="top">
+        <h1 style="
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-weight: 700;
+color: white;
+">
+Hanuman Systems
+</h1>
+        <p style="
+font-family: 'Courier New', Courier, monospace;
+font-weight: bold;
+">Trusted IT hardware and electronic solutions provider based in Bangalore.</p>
+      </div>
+
+      <div class="action-area">
+        
+ <div style="width:100%; display:flex; justify-content:center;">
+
+<span style="
+font-size:18px;
+font-weight:800;
+font-family:'Montserrat', sans-serif;
+background: linear-gradient(90deg, #5a84c7, #6A11CB);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation: pulse 1.5s infinite;
+">
+👉 Touch the link below to view the full company introduction 👈
+</span>
+
+</div>
+
+<style>
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+</style>
+ <button
+  class="show-link"
+  type="button"
+  id="showProfile"
+  style="
+  display:block;
+  margin:0 auto;
+  font-family:'Playfair Display', serif;
+  font-size:19px;
+  font-weight:700;
+  letter-spacing:1px;
+  "
+>
+  View Company Profile
+</button>>
+</div>
+      <article class="content" id="companyProfile" aria-live="polite">
+        <h2 style="
+font-family: 'Montserrat', sans-serif;
+font-size: 36px;
+font-weight: 800;
+background: linear-gradient(90deg, #0f6b5f, #f5b942);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+letter-spacing: 1px;
+">
+Greetings from Hanuman Systems!
+</h2>
+       <p style="
+font-family: 'Poppins', sans-serif;
+font-size: 19px;
+font-weight: 700;
+color: #111111;
+line-height: 1.8;
+">
+  We are a reliable IT hardware and electronic solutions
+  provider based in Bangalore, delivering cost-effective and high-quality infrastructure
+  solutions for diverse business needs.
+</p>
+<div class="note" style="
+font-family: 'Cormorant Garamond', serif;
+font-size: 20px;
+font-weight: 600;
+color: #2c3e50;
+line-height: 1.7;
+letter-spacing: 0.5px;
+padding: 20px;
+border-left: 5px solid #f5b942;
+background: #fff9e8;
+border-radius: 0 8px 8px 0;
+">
+  <strong style="color:#0f6b5f; font-size:20px;">
+    Short Brief:
+  </strong>
+  Hanuman Systems supports organizations with IT hardware, refurbished systems,
+  CCTV, networking, rentals, storage, peripherals, and electronic accessories,
+  backed by competitive pricing, reliable products, prompt support, and
+  PAN India supply capability.
+</div>
+<h3 style="
+font-family: 'Montserrat', sans-serif;
+font-size: 20px;
+font-weight: 800;
+background: linear-gradient(90deg, #ff416c, #ff8c00);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+display: inline-block;
+border-bottom: 3px double #ff8c00;
+padding-bottom: 4px;
+">
+Products & Services
+</h3>
+       <ul style="
+font-family:'Cormorant Garamond', serif;
+font-size:18px;
+font-weight:500;
+color:#2c3e50;
+line-height:1.8;
+padding:20px;
+background:#fffaf2;
+border-left:5px solid #ff8c00;
+border-radius:8px;
+list-style-type:square;
+">
+  <li>IT Hardware Solutions - servers, workstations, desktops, and laptops</li>
+  <li>Refurbished laptops and desktops, quality-tested with warranty</li>
+  <li>Computer components - CPU, GPU, motherboards, storage devices, and accessories</li>
+  <li>CCTV surveillance systems - IP cameras, PTZ cameras, and night vision systems</li>
+  <li>Networking solutions - complete network setup and infrastructure</li>
+  <li>Rental services - laptops and desktops on flexible rental models</li>
+  <li>Storage solutions and IT peripherals</li>
+  <li>Software Licensing: Adobe, Microsoft 365, and Google Workspace</li>
+</ul>
+
+       <h3 style="
+font-family: 'Montserrat', sans-serif;
+font-size: 20px;
+font-weight: 800;
+background: linear-gradient(90deg, #ff416c, #ff8c00);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+display: inline-block;
+border-bottom: 3px double #ff8c00;
+padding-bottom: 4px;
+">
+Brands & Distribution
+</h3>
+        <p style="
+font-family: 'Cormorant Garamond', serif;
+font-size: 19px;
+font-weight: 600;
+color: #2c3e50;
+line-height: 1.8;
+letter-spacing: 0.5px;
+text-align: justify;
+padding: 12px 18px;
+background: #f8f9fa;
+border-left: 4px solid #ff8c00;
+border-radius: 8px;
+">
+  We are a registered partner of <strong>Dell, HP, Lenovo, and Apple</strong>, providing a wide range of IT hardware and technology solutions. We also collaborate with leading brands such as <strong>ViewSonic, BenQ, Epson, Levey, and LG</strong> to deliver quality products and reliable support. Additionally, we are an official distributor of <strong>Micropac</strong>, offering trusted electronic components and industrial solutions.
+</p>
+
+       <h3 style="
+font-family: 'Montserrat', sans-serif;
+font-size: 20px;
+font-weight: 800;
+background: linear-gradient(90deg, #ff416c, #ff8c00);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+display: inline-block;
+border-bottom: 3px double #ff8c00;
+padding-bottom: 4px;
+">
+Electronic Accessories
+</h3><ul style="list-style:none; padding:0;">
+
+<li style="background:#ffffff; padding:14px 18px; margin:12px 0; border-radius:12px; border:1px solid #e5e7eb; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-family:'Montserrat',sans-serif; font-size:16px; font-weight:700; color:#2c3e50;">
+✦ Wireless Keyboard and Mouse Combos
+</li>
+
+<li style="background:#ffffff; padding:14px 18px; margin:12px 0; border-radius:12px; border:1px solid #e5e7eb; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-family:'Montserrat',sans-serif; font-size:16px; font-weight:700; color:#2c3e50;">
+✦ Fast Charging Power Banks
+</li>
+
+<li style="background:#ffffff; padding:14px 18px; margin:12px 0; border-radius:12px; border:1px solid #e5e7eb; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-family:'Montserrat',sans-serif; font-size:16px; font-weight:700; color:#2c3e50;">
+✦ USB-C Multi Chargers
+</li>
+
+<li style="background:#ffffff; padding:14px 18px; margin:12px 0; border-radius:12px; border:1px solid #e5e7eb; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-family:'Montserrat',sans-serif; font-size:16px; font-weight:700; color:#2c3e50;">
+✦ Headsets and Audio Devices
+</li>
+
+<li style="background:#ffffff; padding:14px 18px; margin:12px 0; border-radius:12px; border:1px solid #e5e7eb; box-shadow:0 4px 12px rgba(0,0,0,0.08); font-family:'Montserrat',sans-serif; font-size:16px; font-weight:700; color:#2c3e50;">
+✦ Presentation Tools and Accessories
+</li>
+
+</ul>
+<h3 style="
+font-family: 'Montserrat', sans-serif;
+font-size: 20px;
+font-weight: 800;
+background: linear-gradient(90deg, #ff416c, #ff8c00);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+display: inline-block;
+border-bottom: 3px double #ff8c00;
+padding-bottom: 4px;
+">
+Our Key Strengths
+</h3>
+       <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+
+<ul style="list-style:none; padding:0;">
+
+<li style="font-family:'Cinzel', serif; font-size:18px; font-weight:600; color:#2c3e50; margin:12px 0;">
+✦ Competitive Pricing
+</li>
+
+<li style="font-family:'Cinzel', serif; font-size:18px; font-weight:600; color:#2c3e50; margin:12px 0;">
+✦ Reliable & Tested Products
+</li>
+
+<li style="font-family:'Cinzel', serif; font-size:18px; font-weight:600; color:#2c3e50; margin:12px 0;">
+✦ Prompt Service & Technical Support
+</li>
+
+<li style="font-family:'Cinzel', serif; font-size:18px; font-weight:600; color:#2c3e50; margin:12px 0;">
+✦ PAN India Supply Capability
+</li>
+
+</ul>
+
+        <div class="note" style="
+font-family:'Cormorant Garamond', serif;
+font-size:22px;
+font-weight:600;
+color:#2c3e50;
+line-height:1.8;
+padding:20px;
+background:#fff9e8;
+border-left:5px solid #ff8c00;
+border-radius:8px;
+">
+  <strong style="color:#0f6b5f;">Let's Connect!</strong>
+  We would be glad to understand your current or upcoming requirements and explore opportunities to support your organization. Kindly share your requirements or let us know a convenient time to connect.
+</div>
+
+        <p class="signature" style="
+font-family:'Cormorant Garamond', serif;
+font-size:21px;
+font-weight:600;
+color:#2c3e50;
+line-height:1.7;
+margin-top:20px;
+text-align:right;
+border-top:1px solid #f0f0f0;
+padding-top:14px;
+">
+  Looking forward to your valuable enquiry.<br />
+  <span style="color:#ff8c00; font-weight:800; letter-spacing:0.5px;">
+    Hanuman Systems Team
+  </span>
+</p>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const showProfileButton = document.getElementById("showProfile");
+    const companyProfile = document.getElementById("companyProfile");
+
+    showProfileButton.addEventListener("click", () => {
+      const isVisible = companyProfile.classList.toggle("is-visible");
+      showProfileButton.textContent = isVisible ? "Hide Company Profile" : "View Company Profile";
+
+      if (isVisible) {
+        companyProfile.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  </script>
+</body>
+</html>
